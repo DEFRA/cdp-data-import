@@ -3,3 +3,4 @@ rds-data
 s3
 sts
 iam
+secretsmanager
